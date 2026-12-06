@@ -214,7 +214,7 @@ ctr 0.10.1
   License: MIT OR Apache-2.0
   Texts:   LICENSE-APACHE [T16], LICENSE-MIT [T68]
 
-ctutils 0.4.2
+ctutils 0.4.8
   License: Apache-2.0 OR MIT
   Texts:   LICENSE-APACHE [T6], LICENSE-MIT [T90]
 
@@ -222,7 +222,7 @@ curve25519-dalek-derive 0.1.1
   License: MIT/Apache-2.0
   Texts:   LICENSE-APACHE [T14], LICENSE-MIT [T115]
 
-curve25519-dalek 5.0.0
+curve25519-dalek 5.1.0
   License: BSD-3-Clause
   Texts:   LICENSE [T55]
 
@@ -1821,7 +1821,7 @@ Crates:
   allo-isolate@0.1.27
   clang-sys@1.9.1
   cmov@0.5.4
-  ctutils@0.4.2
+  ctutils@0.4.8
   derive-where@1.7.0
   zeroize@1.9.0
   zeroize_derive@1.5.0
@@ -6929,10 +6929,11 @@ DEALINGS IN THE SOFTWARE.
 ------------------------------------------------------------------------------
 
 Crates:
-  curve25519-dalek@5.0.0
+  curve25519-dalek@5.1.0
 
 Copyright (c) 2016-2021 isis agora lovecruft. All rights reserved.
 Copyright (c) 2016-2021 Henry de Valence. All rights reserved.
+Copyright (c) 2025-2026 The Beneficial AI Foundation. All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are
@@ -8092,7 +8093,7 @@ the following restrictions:
 ------------------------------------------------------------------------------
 
 Crates:
-  ctutils@0.4.2
+  ctutils@0.4.8
 
 Copyright (c) 2025-2026 The RustCrypto Project Developers
 

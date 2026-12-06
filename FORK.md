@@ -17,7 +17,7 @@ matching message text (upstream issue djx-y-z/libsignal_dart#106).
 |------|----------|-----------|
 | Errors | `String` thrown from Rust | `LibSignalException { code, message }` (`rust/src/api/error.rs`) |
 | Native binaries | `djx-y-z/libsignal_dart` releases | `orimovo/libsignal_dart` releases (`_githubRepo` in `hook/build.dart`, and `scripts/check_exists_frb_release.dart`) |
-| Versions | Dart 7.3.1 / crate `libsignal_frb` 6.3.1 | Dart **8.0.1** / crate **7.0.0** |
+| Versions | Dart 7.3.1 / crate `libsignal_frb` 6.3.1 | Dart **8.0.2** / crate **7.0.1** |
 | pub.dev | published | `publish_to: none` — never published |
 | Automation | scheduled bots, AI review, pub.dev publish | disabled — see below |
 
