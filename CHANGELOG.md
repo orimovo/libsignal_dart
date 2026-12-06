@@ -1,5 +1,14 @@
 ## [Unreleased]
 
+## [8.0.1] - 2026-12-06 (native crate libsignal_frb 7.0.0, unchanged)
+
+### Fork
+
+- The fork moved from `waggr-gb/libsignal_dart` to `orimovo/libsignal_dart`.
+  `hook/build.dart` now downloads native binaries from the new location's
+  releases (the same `libsignal_frb-7.0.0` files, moved with the repository).
+  No code or native change.
+
 ## [8.0.0] - 2026-09-28 (waggr-gb fork; native crate libsignal_frb 7.0.0)
 
 ### Fork

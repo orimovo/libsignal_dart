@@ -1,6 +1,6 @@
 # libsignal - Signal Protocol for Dart
 
-> **waggr-gb fork.** This is Waggr's fork of
+> **orimovo fork.** This is Waggr's fork of
 > [djx-y-z/libsignal_dart](https://github.com/djx-y-z/libsignal_dart). It is not
 > on pub.dev — depend on it by git tag, and read [FORK.md](FORK.md) for what
 > differs and how releases are cut:
@@ -8,8 +8,8 @@
 > ```yaml
 > libsignal:
 >   git:
->     url: https://github.com/waggr-gb/libsignal_dart.git
->     ref: v8.0.0
+>     url: https://github.com/orimovo/libsignal_dart.git
+>     ref: v8.0.1
 > ```
 
 [![pub package](https://img.shields.io/pub/v/libsignal.svg)](https://pub.dev/packages/libsignal)

@@ -1,7 +1,7 @@
-# waggr-gb fork of libsignal_dart
+# orimovo fork of libsignal_dart
 
 Upstream: <https://github.com/djx-y-z/libsignal_dart> (pub package `libsignal`).
-Consumer: [waggr-gb/waggr-flutter](https://github.com/waggr-gb/waggr-flutter),
+Consumer: [orimovo/waggr-flutter](https://github.com/orimovo/waggr-flutter),
 which depends on this repository by **git tag**, never via pub.dev.
 
 ## Why this fork exists
@@ -16,8 +16,8 @@ matching message text (upstream issue djx-y-z/libsignal_dart#106).
 | Area | Upstream | This fork |
 |------|----------|-----------|
 | Errors | `String` thrown from Rust | `LibSignalException { code, message }` (`rust/src/api/error.rs`) |
-| Native binaries | `djx-y-z/libsignal_dart` releases | `waggr-gb/libsignal_dart` releases (`_githubRepo` in `hook/build.dart`, and `scripts/check_exists_frb_release.dart`) |
-| Versions | Dart 7.3.1 / crate `libsignal_frb` 6.3.1 | Dart **8.0.0** / crate **7.0.0** |
+| Native binaries | `djx-y-z/libsignal_dart` releases | `orimovo/libsignal_dart` releases (`_githubRepo` in `hook/build.dart`, and `scripts/check_exists_frb_release.dart`) |
+| Versions | Dart 7.3.1 / crate `libsignal_frb` 6.3.1 | Dart **8.0.1** / crate **7.0.0** |
 | pub.dev | published | `publish_to: none` — never published |
 | Automation | scheduled bots, AI review, pub.dev publish | disabled — see below |
 
@@ -52,7 +52,7 @@ overwrites an existing release.
 If a tag push does not start a run (it happened for the fork's first release,
 `libsignal_frb-7.0.0`: the tag was pushed moments after the fork's workflows
 were first registered), dispatch the build ON THE TAG:
-`gh workflow run build-libsignal.yml -R waggr-gb/libsignal_dart --ref libsignal_frb-X.Y.Z`.
+`gh workflow run build-libsignal.yml -R orimovo/libsignal_dart --ref libsignal_frb-X.Y.Z`.
 `github.ref_type` is then `tag`, so the tag/crate-version check still runs.
 
 ### Workflows
@@ -70,7 +70,7 @@ were first registered), dispatch the build ON THE TAG:
 | `ai-review.yml` | **disabled** | needs upstream's secrets |
 | `publish.yml` | **disabled** | would publish to pub.dev under upstream's name |
 
-Disabled with `gh workflow disable <file> -R waggr-gb/libsignal_dart`; state
+Disabled with `gh workflow disable <file> -R orimovo/libsignal_dart`; state
 lives in the repository settings, not in these files, so syncing upstream does
 not re-enable them. Dependabot is off for the fork as well.
 
@@ -80,7 +80,7 @@ not re-enable them. Dependabot is off for the fork as well.
 git remote add upstream https://github.com/djx-y-z/libsignal_dart.git
 git fetch upstream
 git checkout -b sync-upstream origin/main
-git merge upstream/main          # resolve: keep waggr-gb repo refs + our versions
+git merge upstream/main          # resolve: keep orimovo repo refs + our versions
 # regenerate FRB bindings if rust/src/api changed, run the gates:
 #   codegen, cargo clippy -D warnings, cargo test, dart analyze, dart test
 ```
