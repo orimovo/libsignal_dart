@@ -1,7 +1,7 @@
 name: libsignal
 description: "Dart wrapper for libsignal. Signal Protocol implementation for end-to-end encryption, sealed sender, group messaging, and secure cryptographic operations."
 
-version: 8.0.1
+version: 8.0.2
 publish_to: none  # orimovo fork: never published to pub.dev (see FORK.md)
 license: AGPL-3.0
 repository: https://github.com/orimovo/libsignal_dart

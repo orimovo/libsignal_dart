@@ -9,7 +9,7 @@
 > libsignal:
 >   git:
 >     url: https://github.com/orimovo/libsignal_dart.git
->     ref: v8.0.1
+>     ref: v8.0.2
 > ```
 
 [![pub package](https://img.shields.io/pub/v/libsignal.svg)](https://pub.dev/packages/libsignal)

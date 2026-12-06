@@ -1,5 +1,15 @@
 ## [Unreleased]
 
+## [8.0.2] - 2026-12-06 (native crate libsignal_frb 7.0.1)
+
+### Security
+
+- Updated two Rust dependencies with published advisories:
+  `ctutils` 0.4.2 → 0.4.8 (RUSTSEC-2026-0385, non-constant-time mask
+  generation and `u128` comparisons) and `curve25519-dalek` 5.0.0 → 5.1.0
+  (RUSTSEC-2026-0620, scalar multiplication bug in the AVX-512 backend).
+  New native release `libsignal_frb-7.0.1`; no API change.
+
 ## [8.0.1] - 2026-12-06 (native crate libsignal_frb 7.0.0, unchanged)
 
 ### Fork
